@@ -1,0 +1,115 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Emergency Relief Color System - Light Mode */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    /* Primary: Emergency Orange-Red for urgent actions */
+    --primary: 15 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    /* Secondary: Trust Blue for authority/NGO */
+    --secondary: 220 70% 50%;
+    --secondary-foreground: 0 0% 100%;
+    /* Muted: Neutral tones */
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 15% 45%;
+    /* Accent: Warning Amber for alerts */
+    --accent: 45 95% 88%;
+    --accent-foreground: 45 90% 25%;
+    /* Destructive: Critical Red */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+    /* Success: Safe Green */
+    --success: 142 70% 45%;
+    --warning: 45 95% 55%;
+    --info: 220 70% 50%;
+    --border: 214 25% 88%;
+    --input: 214 25% 88%;
+    --ring: 15 85% 55%;
+    /* Chart colors for analytics */
+    --chart-1: 15 85% 55%;
+    --chart-2: 220 70% 50%;
+    --chart-3: 142 70% 45%;
+    --chart-4: 45 95% 55%;
+    --chart-5: 280 65% 60%;
+    /* Sidebar for authority dashboard */
+    --sidebar-background: 220 25% 98%;
+    --sidebar-foreground: 220 15% 20%;
+    --sidebar-primary: 220 70% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 92%;
+    --sidebar-accent-foreground: 220 15% 20%;
+    --sidebar-border: 220 20% 88%;
+    --sidebar-ring: 220 70% 50%;
+  }
+
+  .dark {
+    /* Emergency Relief Color System - Dark Mode */
+    --background: 220 20% 8%;
+    --foreground: 0 0% 95%;
+    --card: 220 20% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 20% 10%;
+    --popover-foreground: 0 0% 95%;
+    /* Primary: Emergency Orange-Red (slightly muted for dark) */
+    --primary: 15 80% 60%;
+    --primary-foreground: 0 0% 100%;
+    /* Secondary: Trust Blue */
+    --secondary: 220 65% 55%;
+    --secondary-foreground: 0 0% 100%;
+    /* Muted: Dark neutral tones */
+    --muted: 220 20% 15%;
+    --muted-foreground: 215 15% 65%;
+    /* Accent: Warning Amber (darker) */
+    --accent: 45 85% 15%;
+    --accent-foreground: 45 95% 85%;
+    /* Destructive: Critical Red (darker) */
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+    /* Success: Safe Green */
+    --success: 142 65% 50%;
+    --warning: 45 90% 60%;
+    --info: 220 65% 55%;
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 15 80% 60%;
+    /* Chart colors for analytics (dark mode) */
+    --chart-1: 15 80% 60%;
+    --chart-2: 220 65% 55%;
+    --chart-3: 142 65% 50%;
+    --chart-4: 45 90% 60%;
+    --chart-5: 280 60% 65%;
+    /* Sidebar for authority dashboard (dark) */
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 220 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 220 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
